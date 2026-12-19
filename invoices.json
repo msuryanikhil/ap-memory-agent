@@ -1,0 +1,38 @@
+[
+  {
+    "invoice_id": "INV-2026-8841",
+    "vendor": "Apex Logistics LLC",
+    "po_number": "PO-4490",
+    "po_amount": 7000.00,
+    "invoice_amount": 7315.00,
+    "discrepancy_amount": 315.00,
+    "discrepancy_percent": 4.5,
+    "line_item_note": "Added 4.5% regional diesel fuel surcharge ($315.00)",
+    "payment_terms": "Net 30",
+    "scenario_hint": "Step 1 (No Memory): No vendor rule is in memory yet, so the agent flags this 4.5% fuel surcharge as unapproved and asks the AP Manager for a rule."
+  },
+  {
+    "invoice_id": "INV-2026-8912",
+    "vendor": "Apex Logistics LLC",
+    "po_number": "PO-4518",
+    "po_amount": 8200.00,
+    "invoice_amount": 8610.00,
+    "discrepancy_amount": 410.00,
+    "discrepancy_percent": 5.0,
+    "line_item_note": "Added 5.0% regional diesel fuel surcharge ($410.00)",
+    "payment_terms": "Net 30",
+    "scenario_hint": "Step 2 (With Memory): Agent recalls your rule and auto-approves."
+  },
+  {
+    "invoice_id": "INV-2026-9004",
+    "vendor": "Apex Logistics LLC",
+    "po_number": "PO-4602",
+    "po_amount": 8000.00,
+    "invoice_amount": 8680.00,
+    "discrepancy_amount": 680.00,
+    "discrepancy_percent": 8.5,
+    "line_item_note": "Added 8.5% peak-season fuel surcharge ($680.00)",
+    "payment_terms": "Net 30",
+    "scenario_hint": "Step 3 (Edge Case): Exceeds recalled cap—agent escalates to Sarah."
+  }
+]
